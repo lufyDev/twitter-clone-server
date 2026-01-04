@@ -3,6 +3,7 @@ import express from "express";
 import bodyParser from "body-parser";
 import { ApolloServer } from "@apollo/server";
 import { expressMiddleware } from '@as-integrations/express5';
+import { User } from "./user/index.js";
 
 export async function initServer() {
 
@@ -12,13 +13,15 @@ export async function initServer() {
 
     const graphqlServer = new ApolloServer({
         typeDefs: `
+            ${User.types}
+
             type Query {
-                sayHello: String!
+                ${User.queries}    
             }
         `,
         resolvers: {
             Query: {
-                sayHello: () => `Hello from graphql server`
+                ...User.resolvers.queries
             }
         }
     })

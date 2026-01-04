@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
     "prisma": "^6.19.0",
     "tsc-watch": "^7.2.0",
     "typescript": "^5.9.3"
@@ -19,8 +20,10 @@
     "@apollo/server": "^5.1.0",
     "@as-integrations/express5": "^1.1.2",
     "@prisma/client": "^6.19.0",
+    "axios": "^1.13.2",
     "body-parser": "^2.2.0",
     "express": "^5.1.0",
-    "graphql": "^16.12.0"
+    "graphql": "^16.12.0",
+    "jsonwebtoken": "^9.0.3"
   }
 }
