@@ -4,10 +4,12 @@ import bodyParser from "body-parser";
 import { ApolloServer } from "@apollo/server";
 import { expressMiddleware } from '@as-integrations/express5';
 import { User } from "./user/index.js";
+import cors from "cors"
 
 export async function initServer() {
 
     const app = express();
+    app.use(cors())
 
     app.use(bodyParser.json())
 
